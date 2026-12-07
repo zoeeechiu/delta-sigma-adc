@@ -85,6 +85,9 @@
 					<output>int2 output
 						<evalType>point</evalType>
 					</output>
+					<output>vin diff
+						<evalType>point</evalType>
+					</output>
 				</outputs>
 			</test>
 		</tests>
