@@ -4,11 +4,27 @@
 Pipeline: CSV (time, comparator-output voltage) -> one bit per clock -> +-1 stream
           -> SNDR from FFT (0..20 kHz) -> sinc^3 filter + decimate by 64 -> plots.
 
-Examples
-  DC input test (no sine needed):
-      python analyze_modulator.py out.csv --dc --vref 0.32
-  Sine input test:
-      python analyze_modulator.py out.csv --n 4096 --skip 64 --amp 0.25
+Usage (the CSV is the only required argument; --n and --skip are chosen automatically)
+  DC input test (prints the ones density and the input estimate, no plots):
+      python3 digital.py out.csv --dc
+  Sine input test (prints tone, SNDR, digital output words; opens a figure with 3 stacked graphs):
+      python3 digital.py out.csv
+  Same, and also compare against your known input amplitude (peak, volts):
+      python3 digital.py out.csv --amp 0.25
+  Also show the spectrum that the SNDR is computed from (optional):
+      python3 digital.py out.csv --spectrum
+
+Options you may want
+  --amp A     input peak amplitude in volts. Only used to draw the dashed "ideal input"
+              on the plots and to print it next to the measured peak. It does not
+              affect the SNDR.
+  --n, --skip override the automatic number of cycles analyzed / start-up cycles dropped.
+  --vref V    DAC reference (default 0.32); must match the DAC's vref in Cadence.
+  --bits B    word length used when printing integer output codes (default 12).
+  --frac F    where in each clock cycle to read the bit (default 0.5).
+
+A sine run needs a whole number of input periods in the analyzed window:
+  f_in = K * fS / N   (for example K=7, N=4096 -> 8.75 kHz, simulate 812.5 us).
 """
 import argparse
 import re
@@ -101,6 +117,7 @@ def main():
     ap.add_argument("--fin", type=float, default=None, help="input frequency (auto-detected if omitted)")
     ap.add_argument("--amp", type=float, default=None, help="differential input peak amplitude, volts")
     ap.add_argument("--bits", type=int, default=12, help="word length used to print integer output codes")
+    ap.add_argument("--spectrum", action="store_true", help="also open the spectrum plot used for the SNDR")
     ap.add_argument("--dc", action="store_true", help="DC test: report ones density and input estimate")
     ap.add_argument("--out", default="modulator_results.png")
     a = ap.parse_args()
@@ -150,29 +167,41 @@ def main():
     # (no Agg backend: the plot opens in a window instead of being saved)
     import matplotlib.pyplot as plt
 
-    span = int(2 * a.fs / fin) if fin > 0 else 1200              # about two input periods
+    span = int(2 * a.fs / fin) if fin > 0 else 1200              # show about two input periods
     span = max(64, min(span, len(y) - warm))
-    sl = slice(warm, warm + span)
-    tus = (np.arange(len(y)) * T * 1e6)
-    dsel = idx[(idx >= warm) & (idx < warm + span)]
+    lo, hi = warm, warm + span
+    tabs = (a.skip + np.arange(len(y)) + a.frac) * T * 1e6       # simulation time in us
+    dsel = idx[(idx >= lo) & (idx < hi)]
+    ref = a.amp * np.sin(2 * np.pi * fin * tabs * 1e-6) * 1e3 if (a.amp and fin > 0) else None
 
-    fig, ax = plt.subplots(2, 2, figsize=(13, 8))
-    ax[0, 0].step(tus[sl], y[sl], where="mid", lw=0.6)
-    ax[0, 0].set(title="1) Modulator output: 1-bit stream at 5.12 MHz (+1 = Vref, -1 = -Vref)",
-                 xlabel="time (us)", ylabel="bit")
-    ax[0, 1].plot(tus[sl], filt[sl] * 1e3, lw=1)
-    ax[0, 1].set(title="2) After digital filter (sinc3): still 5.12 MHz, now looks like the input",
-                 xlabel="time (us)", ylabel="mV")
-    ax[1, 0].stem(tus[dsel], filt[dsel] * 1e3, basefmt=" ")
-    ax[1, 0].set(title="3) After decimator (keep 1 of 64): the ADC output, one number per 12.5 us",
-                 xlabel="time (us)", ylabel="mV  (each stem = one digital output word)")
-    f = np.fft.rfftfreq(len(y), 1 / a.fs)
-    ax[1, 1].semilogx(f[1:], 10 * np.log10(P[1:] / P.max()))
-    ax[1, 1].axvline(a.fb, color="r", ls="--")
-    ax[1, 1].set(title=f"Bitstream spectrum (SNDR = {snr:.1f} dB)", xlabel="Hz", ylabel="dB")
+    fig, ax = plt.subplots(3, 1, figsize=(11, 8), sharex=True)
+    ax[0].step(tabs[lo:hi], y[lo:hi], where="mid", lw=0.6)
+    ax[0].set(title="1) Modulator output: 1-bit stream at 5.12 MHz (+1 = +Vref, -1 = -Vref)", ylabel="bit")
+    ax[1].plot(tabs[lo:hi], filt[lo:hi] * 1e3, lw=1.2, label="filter output")
+    ax[1].set(title="2) After digital filter (sinc3): still 5.12 MHz, delayed by the filter", ylabel="mV")
+    ax[2].stem(tabs[dsel], filt[dsel] * 1e3, basefmt=" ")
+    ax[2].set(title="3) After decimator (1 of every 64): ADC output words, one per 12.5 us",
+              ylabel="mV", xlabel="time (us)")
+    for k in (1, 2):
+        ax[k].axhline(0, color="gray", lw=0.5)
+        if ref is not None:
+            ax[k].plot(tabs[lo:hi], ref[lo:hi], "--", color="orange", lw=1, label="ideal input")
+    if ref is not None:
+        ax[1].legend(loc="upper right")
+    fig.suptitle(f"SNDR = {snr:.1f} dB  (spec >= 60 dB)" if np.isfinite(snr)
+                 else "SNDR needs a longer run (>= 4096 cycles, 812.5 us)")
     plt.tight_layout()
     # plt.savefig(a.out, dpi=120)      # uncomment to save the figure as a PNG
     # print(f"saved {a.out}")
+
+    if a.spectrum:                                               # optional: the FFT behind the SNDR
+        f = np.fft.rfftfreq(len(y), 1 / a.fs)
+        fs_, axs = plt.subplots(figsize=(8, 4))
+        axs.semilogx(f[1:], 10 * np.log10(P[1:] / P.max()))
+        axs.axvline(a.fb, color="r", ls="--", label="20 kHz band edge")
+        axs.set(title=f"Bitstream spectrum (SNDR = {snr:.1f} dB)", xlabel="Hz", ylabel="dB (0 dB = tone)")
+        axs.legend()
+        fs_.tight_layout()
     plt.show()
 
 
