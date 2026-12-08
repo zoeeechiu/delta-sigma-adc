@@ -1,0 +1,750 @@
+Pegasus 23.23-s012 FQI4taiD9nrw03yL75/Hvg 2026-12-07 22:09:06 1271792 ecelinux-18.ece.cornell.edu
+Copyright 2024 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -lvs -top_cell integrator2_physical -source_top_cell integrator2_physical -log_dir LOGS -spice /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/extracted.spi -control /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/lvs.ctl /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/technology.rul
+INFO:    Launch host CPU: Model: INTEL(R) XEON(R) GOLD 6548Y+, OS: Red Hat Enterprise Linux release 8.10 (Ootpa), Logical cores: 8, Physical cores: 4, Cache: 61440 KB, CPU Speed: 2600 MHz
+         Launch host Memory: MemTotal: 31885 MB,  MemFree: 1594 MB,  SwapTotal: 4095 MB,  SwapFree: 0 MB,  VmallocTotal: 13421772799 MB,  VmallocUsed: 366 MB
+INFO:    Current path: /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs
+INFO:    Run directory same as current path
+INFO:    Log directory: /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/LOGS
+INFO:    PVL parsing results:
+WARNING: In technology 'gpdk045_pvs', the rule set 'default' is not a Pegasus rule set.
+It will be accepted for this run but should be changed to a pegasusRuleSet.
+WARNING: TEXT_DEPTH at line 87 in file /opt/cadence-designkits/gpdk045_v_6_0/pvs/./pvlLVS.rul is skipped. It is set in control file.
+
+INFO:    See "/home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/LOGS/pvl.log" for additional details.
+
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_LVS' version 23.2
+INFO:    License checkout successful ... 2026-12-07 22:09:08
+
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_16nm' version 23.2
+INFO:    License checkout successful ... 2026-12-07 22:09:08
+WARNING: Neither hcell nor -automatch option is specified.
+INFO:    Worker 0 started on host ecelinux-18.ece.cornell.edu with 1 cpu(s)
+         CPU: Model: INTEL(R) XEON(R) GOLD 6548Y+, OS: Red Hat Enterprise Linux release 8.10 (Ootpa), Logical cores: 8, Physical cores: 4, Cache: 61440 KB, CPU Speed: 2600 MHz
+         Memory: MemTotal: 31885 MB,  MemFree: 1594 MB,  SwapTotal: 4095 MB,  SwapFree: 0 MB,  VmallocTotal: 13421772799 MB,  VmallocUsed: 366 MB
+INFO:    LVS report file: /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/integrator2_physical.rep 
+INFO:    Extracted layout netlist: /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/extracted.spi 
+INFO:    Setting LAYOUT_PATH to: /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/integrator2_physical.gds 
+INFO:    Setting LAYOUT_PRIMARY to: integrator2_physical 
+INFO:    Setting SCHEMATIC_PATH to: /home/xl2345/ece4530/delta-sigma-adc/layout_work/reference.cdl 
+INFO:    Setting SCHEMATIC_PRIMARY to: integrator2_physical 
+
+INFO:    Gdsii input summary
+         File name: /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/integrator2_physical.gds
+         File size: 319488
+         Version: 5.0
+         Library name: adc
+         Last modified: 2026-12-7 22:4:1
+         Last accessed: 2026-12-7 22:9:1
+         Database unit in user units: 0.0005
+         Database unit in meters: 5e-10
+         Magnification: 1 
+
+INFO:    Cell Summary:
+         ----------------------------------------------------------------------------
+             CELL                            INSTANCE    GEOMETRY      LABELS        HREF        FREF
+         ----------------------------------------------------------------------------
+         M8_M7_CDNS_796699341740                    0           3           0          73          73
+         M4_M3_CDNS_796699341741                    0           3           0         240         294
+         M7_M6_CDNS_796699341742                    0           3           0          60          60
+         M6_M5_CDNS_796699341743                    0           3           0         163         163
+         M5_M4_CDNS_796699341744                    0           3           0         147         147
+         M3_M2_CDNS_796699341745                    0           3           0          41        1174
+         M2_M1_CDNS_796699341746                    0           3           0          41        1174
+         M1_PSUB_CDNS_796699341747                  0          12           0           5        1054
+         M11_M10_CDNS_796699341748                  0           4           0           1        1048
+         M10_M9_CDNS_796699341749                   0           4           0           2        2096
+         M9_M8_CDNS_7966993417410                   0           4           0           2        2096
+         M8_M7_CDNS_7966993417411                   0           4           0           2        2096
+         M7_M6_CDNS_7966993417412                   0           4           0           2        2096
+         M6_M5_CDNS_7966993417413                   0           4           0           2        2096
+         M5_M4_CDNS_7966993417414                   0           4           0           2        2096
+         M4_M3_CDNS_7966993417415                   0           4           0           2        2096
+         mimcap_CDNS_796699341740                   0         172           4           1        1048
+         mim_unit_31f25                            19          25           6         844        1048
+         mim_20p                                  700         186           6           1           1
+         mim_6p                                   228         114           6           2           2
+         resnsnpoly_CDNS_796699341741               0          10           4           1           2
+         rpoly_5k                                   8          19           6           2           2
+         resnsnpoly_CDNS_796699341742               0         162           4           1           1
+         rpoly_100k                                 8          19           6           1           1
+         resnsnpoly_CDNS_796699341743               0          82           4           1           1
+         rpoly_50k                                  8          19           6           1           1
+         resnsnpoly_CDNS_796699341744               0         506           4           1           2
+         rpoly_1008k                                8          19           6           2           2
+         pmos1v_CDNS_796699341745                   0          28          11           1           2
+         p1_w280_l160_m1                            9          30           8           2           2
+         pmos1v_CDNS_796699341746                   0         142          29           1           6
+         p1_w280_l160_m10                           9          30           8           6           6
+         nmos1v_CDNS_796699341747                   0          27           8           1           1
+         n1_w240_l160_m1                            9          30           8           1           1
+         nmos1v_CDNS_796699341748                   0         268          46           1           2
+         n1_w240_l160_m20                           9          30           8           2           2
+         nmos1v_CDNS_796699341749                   0         141          26           1           6
+         n1_w240_l160_m10                           9          30           8           6           6
+         opamp_v2_physical                        310         624          16           1           1
+         pmos2v_CDNS_7966993417410                  0          38          11           1           2
+         p2_w640_l150_m1                            9          30           8           2           2
+         nmos2v_CDNS_7966993417411                  0          37           8           1           8
+         n2_w640_l150_m1                            9          30           8           8           8
+         mim_250f                                  20          42           6           2           2
+         mim_125f                                  10          24           6           2           2
+         integrator2_physical                     300         535          26           1           1
+         ----------------------------------------------------------------------------
+         TOTAL CELL = 46;  INSTANCE = 1682;  GEOMETRY = 3514;  LABEL = 311
+
+INFO:    Layer Summary:
+         ----------------------------------------------------------------------------
+             LAYER                       ID       HPN      HTC        FPN       FTC
+         ----------------------------------------------------------------------------
+         BJTdum                        1000         0         0         0         0
+         Bondpad                       1001         0         0         0         0
+         Cap3dum                       1002         0         0         0         0
+         CapMetal                      1003         1         0      1048         0
+         Capdum                        1004         0         0         0         0
+         Cont                          1005       437         0     10763         0
+         DIOdummy                      1006         0         0         0         0
+         IND2dummy                     1007         0         0         0         0
+         INDdummy                      1008         0         0         0         0
+         M1Resdum                      1009         0         0         0         0
+         M2Resdum                      1010         0         0         0         0
+         M3Resdum                      1011         0         0         0         0
+         M4Resdum                      1012         0         0         0         0
+         M5Resdum                      1013         0         0         0         0
+         M6Resdum                      1014         0         0         0         0
+         M7Resdum                      1015         0         0         0         0
+         M8Resdum                      1016         0         0         0         0
+         M9Resdum                      1017         0         0         0         0
+         M10Resdum                     1018         0         0         0         0
+         M11Resdum                     1019         0         0         0         0
+         Metal1                        1020       487         0      4498         0
+         Metal2                        1021        93         0      3696         0
+         Metal3                        1022       483         0     10692         0
+         Metal4                        1023       312         0      7107         0
+         Metal5                        1024       375         0      6967         0
+         Metal6                        1025       191         0      6696         0
+         Metal7                        1026       225         0      6640         0
+         Metal8                        1027        97         0      6453         0
+         Metal9                        1028         4         0      6288         0
+         Metal10                       1029         6         0      7336         0
+         Metal11                       1030         4         0      4192         0
+         NPN2dum                       1031         0         0         0         0
+         NPN5dum                       1032         0         0         0         0
+         NPN10dum                      1033         0         0         0         0
+         NPNdummy                      1034         0         0         0         0
+         Nburied                       1035         0         0         0         0
+         Nhvt                          1036         0         0         0         0
+         Nimp                          1037        15         0        50         0
+         Nlvt                          1038         0         0         0         0
+         Nwell                         1039         3         0        10         0
+         Nzvt                          1040         0         0         0         0
+         Oxide                         1041       103         0      1454         0
+         Oxide_thk                     1042         2         0        10         0
+         PNPdummy                      1043         0         0         0         0
+         Phvt                          1044         0         0         0         0
+         Pimp                          1045        11         0      1091         0
+         Plvt                          1046         0         0         0         0
+         Poly                          1047       465         0      1193         0
+         Psub                          1048         0         0         0         0
+         ResWdum                       1049         0         0         0         0
+         Resdum                        1050         4         0         6         0
+         SiProt                        1051         4         0         6         0
+         Via1                          1052         1         0      1174         0
+         Via2                          1053         1         0      1174         0
+         Via3                          1054         3         0      4486         0
+         Via4                          1055         3         0      4339         0
+         Via5                          1056         3         0      4355         0
+         Via6                          1057         3         0      4252         0
+         Via7                          1058         3         0      4265         0
+         Via8                          1059         2         0      4192         0
+         Via9                          1060         2         0      4192         0
+         Via10                         1061       171         0    179208         0
+         ind10_text                    1062         0         1         0      1048
+         ind11_text                    1063         0         1         0      1048
+         metal1_conn_text              1064         0       138         0       520
+         metal2_conn_text              1065         0         0         0         0
+         metal3_conn_text              1066         0        43         0      3270
+         metal4_conn_text              1067         0        12         0        21
+         metal5_conn_text              1068         0         8         0         8
+         metal6_conn_text              1069         0         0         0         0
+         metal7_conn_text              1070         0        13         0        13
+         metal8_conn_text              1071         0         0         0         0
+         metal9_conn_text              1072         0         0         0         0
+         metal10_conn_text             1073         0         1         0      1048
+         metal11_conn_text             1074         0         1         0      1048
+         m1_label                      1076         0         0         0         0
+         m2_label                      1077         0         0         0         0
+         m3_label                      1078         0        43         0      3270
+         m4_label                      1079         0        12         0        21
+         m5_label                      1080         0         8         0         8
+         m6_label                      1081         0         0         0         0
+         m7_label                      1082         0        13         0        13
+         m8_label                      1083         0         0         0         0
+         m9_label                      1084         0         0         0         0
+         m10_label                     1085         0         0         0         0
+         m11_label                     1086         0         0         0         0
+         m1_pin                        1087         0         0         0         0
+         m2_pin                        1088         0         0         0         0
+         m3_pin                        1089         0         0         0         0
+         m4_pin                        1090         0         0         0         0
+         m5_pin                        1091         0         0         0         0
+         m6_pin                        1092         0         0         0         0
+         m7_pin                        1093         0         0         0         0
+         m8_pin                        1094         0         0         0         0
+         m9_pin                        1095         0         0         0         0
+         m10_pin                       1096         0         0         0         0
+         m11_pin                       1097         0         0         0         0
+         text                          1098         0         8         0        12
+         nwell_conn_text              10645         0         3         0        10
+         nwell_label                  10765         0         3         0        10
+         nwell_pin                    10875         0         3         0        10
+         ----------------------------------------------------------------------------
+
+INFO:    CHIP EXTENT: -60000 -72000 2970360 762140
+
+
+INFO:    Ports ...
+         ========================================================================
+
+INFO:    Texts For Connectivity ...
+         ========================================================================
+         vin- (-26.000, -35.800) 1070 integrator2_physical
+         vin+ (-24.000, -35.800) 1070 integrator2_physical
+         vdd (-22.000, -35.800) 1070 integrator2_physical
+         vdac- (-20.000, -35.800) 1070 integrator2_physical
+         vdac+ (-18.000, -35.800) 1070 integrator2_physical
+         vcmi (-16.000, -35.800) 1070 integrator2_physical
+         rst (-14.000, -35.800) 1070 integrator2_physical
+         phi2 (-12.000, -35.800) 1070 integrator2_physical
+         phi1 (-10.000, -35.800) 1070 integrator2_physical
+         outp (-8.000, -35.800) 1070 integrator2_physical
+         outn (-6.000, -35.800) 1070 integrator2_physical
+         ibias (-4.000, -35.800) 1070 integrator2_physical
+         gnd (-2.000, -35.800) 1070 integrator2_physical
+         vin- (-26.000, -35.800) 1082 integrator2_physical
+         vin+ (-24.000, -35.800) 1082 integrator2_physical
+         vdd (-22.000, -35.800) 1082 integrator2_physical
+         vdac- (-20.000, -35.800) 1082 integrator2_physical
+         vdac+ (-18.000, -35.800) 1082 integrator2_physical
+         vcmi (-16.000, -35.800) 1082 integrator2_physical
+         rst (-14.000, -35.800) 1082 integrator2_physical
+         phi2 (-12.000, -35.800) 1082 integrator2_physical
+         phi1 (-10.000, -35.800) 1082 integrator2_physical
+         outp (-8.000, -35.800) 1082 integrator2_physical
+         outn (-6.000, -35.800) 1082 integrator2_physical
+         ibias (-4.000, -35.800) 1082 integrator2_physical
+         gnd (-2.000, -35.800) 1082 integrator2_physical
+         PLUS (-2.000, -2.000) 1067 mim_125f
+         MINUS (-2.000, -3.000) 1067 mim_125f
+         B (-2.000, -4.000) 1067 mim_125f
+         PLUS (-2.000, -2.000) 1079 mim_125f
+         MINUS (-2.000, -3.000) 1079 mim_125f
+         B (-2.000, -4.000) 1079 mim_125f
+         PLUS (-2.000, -2.000) 1067 mim_250f
+         MINUS (-2.000, -3.000) 1067 mim_250f
+         B (-2.000, -4.000) 1067 mim_250f
+         PLUS (-2.000, -2.000) 1079 mim_250f
+         MINUS (-2.000, -3.000) 1079 mim_250f
+         B (-2.000, -4.000) 1079 mim_250f
+         S (1.280, -2.500) 1066 n2_w640_l150_m1
+         G (0.575, -2.500) 1066 n2_w640_l150_m1
+         D (-0.425, -2.500) 1066 n2_w640_l150_m1
+         B (-1.490, -2.500) 1066 n2_w640_l150_m1
+         S (1.280, -2.500) 1078 n2_w640_l150_m1
+         G (0.575, -2.500) 1078 n2_w640_l150_m1
+         D (-0.425, -2.500) 1078 n2_w640_l150_m1
+         B (-1.490, -2.500) 1078 n2_w640_l150_m1
+         S_source_0 (-0.090, 0.730) 1064 nmos2v_CDNS_7966993417411
+         S_source_0 (-0.090, 0.670) 1064 nmos2v_CDNS_7966993417411
+         S_source_0 (-0.090, 0.320) 1064 nmos2v_CDNS_7966993417411
+         G (0.075, 0.850) 1064 nmos2v_CDNS_7966993417411
+         D_drain_0 (0.240, 0.320) 1064 nmos2v_CDNS_7966993417411
+         D_drain_0 (0.240, -0.030) 1064 nmos2v_CDNS_7966993417411
+         D_drain_0 (0.240, -0.090) 1064 nmos2v_CDNS_7966993417411
+         B_tapLeft (-0.570, 0.320) 1064 nmos2v_CDNS_7966993417411
+         S (1.340, -2.500) 1066 p2_w640_l150_m1
+         G (0.575, -2.500) 1066 p2_w640_l150_m1
+         D (-0.425, -2.500) 1066 p2_w640_l150_m1
+         B (-1.670, -2.500) 1066 p2_w640_l150_m1
+         S (1.340, -2.500) 1078 p2_w640_l150_m1
+         G (0.575, -2.500) 1078 p2_w640_l150_m1
+         D (-0.425, -2.500) 1078 p2_w640_l150_m1
+         B (-1.670, -2.500) 1078 p2_w640_l150_m1
+         B_tapLeft (-0.165, 0.320) 10765 pmos2v_CDNS_7966993417410
+         S_source_0 (-0.090, 0.730) 1064 pmos2v_CDNS_7966993417410
+         S_source_0 (-0.090, 0.670) 1064 pmos2v_CDNS_7966993417410
+         S_source_0 (-0.090, 0.320) 1064 pmos2v_CDNS_7966993417410
+         G (0.075, 0.850) 1064 pmos2v_CDNS_7966993417410
+         D_drain_0 (0.240, 0.320) 1064 pmos2v_CDNS_7966993417410
+         D_drain_0 (0.240, -0.030) 1064 pmos2v_CDNS_7966993417410
+         D_drain_0 (0.240, -0.090) 1064 pmos2v_CDNS_7966993417410
+         B_tapLeft (-0.570, 0.320) 1064 pmos2v_CDNS_7966993417410
+         B_tapLeft (-0.165, 0.320) 10875 pmos2v_CDNS_7966993417410
+         B_tapLeft (-0.165, 0.320) 10645 pmos2v_CDNS_7966993417410
+         vdd (-16.000, -39.400) 1068 opamp_v2_physical
+         vcmi (-14.000, -39.400) 1068 opamp_v2_physical
+         outp (-12.000, -39.400) 1068 opamp_v2_physical
+         outn (-10.000, -39.400) 1068 opamp_v2_physical
+         inp (-8.000, -39.400) 1068 opamp_v2_physical
+         inn (-6.000, -39.400) 1068 opamp_v2_physical
+         Ibias (-2.000, -39.400) 1068 opamp_v2_physical
+         gnd (-4.000, -39.400) 1068 opamp_v2_physical
+         vdd (-16.000, -39.400) 1080 opamp_v2_physical
+         vcmi (-14.000, -39.400) 1080 opamp_v2_physical
+         outp (-12.000, -39.400) 1080 opamp_v2_physical
+         outn (-10.000, -39.400) 1080 opamp_v2_physical
+         inp (-8.000, -39.400) 1080 opamp_v2_physical
+         inn (-6.000, -39.400) 1080 opamp_v2_physical
+         Ibias (-2.000, -39.400) 1080 opamp_v2_physical
+         gnd (-4.000, -39.400) 1080 opamp_v2_physical
+         S (4.050, -2.500) 1066 n1_w240_l160_m10
+         G (2.020, -2.500) 1066 n1_w240_l160_m10
+         D (1.020, -2.500) 1066 n1_w240_l160_m10
+         B (-1.250, -2.500) 1066 n1_w240_l160_m10
+         S (4.050, -2.500) 1078 n1_w240_l160_m10
+         G (2.020, -2.500) 1078 n1_w240_l160_m10
+         D (1.020, -2.500) 1078 n1_w240_l160_m10
+         B (-1.250, -2.500) 1078 n1_w240_l160_m10
+         S_source_0 (3.120, 0.270) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (3.120, 0.120) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (2.480, 0.270) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (2.480, 0.120) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (1.840, 0.270) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (1.840, 0.120) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (1.520, 0.330) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (1.200, 0.270) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (1.200, 0.120) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (0.560, 0.270) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (0.560, 0.120) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (-0.080, 0.270) 1064 nmos1v_CDNS_796699341749
+         S_source_0 (-0.080, 0.120) 1064 nmos1v_CDNS_796699341749
+         G (1.520, 0.450) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (2.800, 0.120) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (2.800, -0.030) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (2.160, 0.120) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (2.160, -0.030) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (1.520, 0.120) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (1.520, -0.030) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (1.520, -0.090) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (0.880, 0.120) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (0.880, -0.030) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (0.240, 0.120) 1064 nmos1v_CDNS_796699341749
+         D_drain_0 (0.240, -0.030) 1064 nmos1v_CDNS_796699341749
+         B_tapLeft (-0.315, 0.120) 1064 nmos1v_CDNS_796699341749
+         S (7.250, -2.500) 1066 n1_w240_l160_m20
+         G (3.620, -2.500) 1066 n1_w240_l160_m20
+         D (2.620, -2.500) 1066 n1_w240_l160_m20
+         B (-1.250, -2.500) 1066 n1_w240_l160_m20
+         S (7.250, -2.500) 1078 n1_w240_l160_m20
+         G (3.620, -2.500) 1078 n1_w240_l160_m20
+         D (2.620, -2.500) 1078 n1_w240_l160_m20
+         B (-1.250, -2.500) 1078 n1_w240_l160_m20
+         S_source_0 (6.320, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (6.320, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (5.680, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (5.680, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (5.040, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (5.040, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (4.400, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (4.400, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (3.760, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (3.760, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (3.120, 0.330) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (3.120, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (3.120, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (2.480, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (2.480, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (1.840, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (1.840, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (1.200, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (1.200, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (0.560, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (0.560, 0.120) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (-0.080, 0.270) 1064 nmos1v_CDNS_796699341748
+         S_source_0 (-0.080, 0.120) 1064 nmos1v_CDNS_796699341748
+         G (3.120, 0.450) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (6.000, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (6.000, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (5.360, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (5.360, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (4.720, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (4.720, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (4.080, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (4.080, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (3.440, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (3.440, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (3.120, -0.090) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (2.800, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (2.800, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (2.160, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (2.160, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (1.520, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (1.520, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (0.880, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (0.880, -0.030) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (0.240, 0.120) 1064 nmos1v_CDNS_796699341748
+         D_drain_0 (0.240, -0.030) 1064 nmos1v_CDNS_796699341748
+         B_tapLeft (-0.315, 0.120) 1064 nmos1v_CDNS_796699341748
+         S (1.170, -2.500) 1066 n1_w240_l160_m1
+         G (0.580, -2.500) 1066 n1_w240_l160_m1
+         D (-0.420, -2.500) 1066 n1_w240_l160_m1
+         B (-1.250, -2.500) 1066 n1_w240_l160_m1
+         S (1.170, -2.500) 1078 n1_w240_l160_m1
+         G (0.580, -2.500) 1078 n1_w240_l160_m1
+         D (-0.420, -2.500) 1078 n1_w240_l160_m1
+         B (-1.250, -2.500) 1078 n1_w240_l160_m1
+         S_source_0 (-0.080, 0.330) 1064 nmos1v_CDNS_796699341747
+         S_source_0 (-0.080, 0.270) 1064 nmos1v_CDNS_796699341747
+         S_source_0 (-0.080, 0.120) 1064 nmos1v_CDNS_796699341747
+         G (0.080, 0.450) 1064 nmos1v_CDNS_796699341747
+         D_drain_0 (0.240, 0.120) 1064 nmos1v_CDNS_796699341747
+         D_drain_0 (0.240, -0.030) 1064 nmos1v_CDNS_796699341747
+         D_drain_0 (0.240, -0.090) 1064 nmos1v_CDNS_796699341747
+         B_tapLeft (-0.315, 0.120) 1064 nmos1v_CDNS_796699341747
+         S (4.050, -2.500) 1066 p1_w280_l160_m10
+         G (2.020, -2.500) 1066 p1_w280_l160_m10
+         D (1.020, -2.500) 1066 p1_w280_l160_m10
+         B (-1.225, -2.500) 1066 p1_w280_l160_m10
+         S (4.050, -2.500) 1078 p1_w280_l160_m10
+         G (2.020, -2.500) 1078 p1_w280_l160_m10
+         D (1.020, -2.500) 1078 p1_w280_l160_m10
+         B (-1.225, -2.500) 1078 p1_w280_l160_m10
+         B_tapLeft (1.407, 0.140) 10765 pmos1v_CDNS_796699341746
+         S_source_0 (3.120, 0.310) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (3.120, 0.140) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (2.480, 0.310) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (2.480, 0.140) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (1.840, 0.310) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (1.840, 0.140) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (1.520, 0.370) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (1.200, 0.310) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (1.200, 0.140) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (0.560, 0.310) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (0.560, 0.140) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (-0.080, 0.310) 1064 pmos1v_CDNS_796699341746
+         S_source_0 (-0.080, 0.140) 1064 pmos1v_CDNS_796699341746
+         G (1.520, 0.490) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (2.800, 0.140) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (2.800, -0.030) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (2.160, 0.140) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (2.160, -0.030) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (1.520, 0.140) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (1.520, -0.030) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (1.520, -0.090) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (0.880, 0.140) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (0.880, -0.030) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (0.240, 0.140) 1064 pmos1v_CDNS_796699341746
+         D_drain_0 (0.240, -0.030) 1064 pmos1v_CDNS_796699341746
+         B_tapLeft (-0.302, 0.140) 1064 pmos1v_CDNS_796699341746
+         B_tapLeft (1.407, 0.140) 10875 pmos1v_CDNS_796699341746
+         B_tapLeft (1.407, 0.140) 10645 pmos1v_CDNS_796699341746
+         S (1.170, -2.500) 1066 p1_w280_l160_m1
+         G (0.580, -2.500) 1066 p1_w280_l160_m1
+         D (-0.420, -2.500) 1066 p1_w280_l160_m1
+         B (-1.225, -2.500) 1066 p1_w280_l160_m1
+         S (1.170, -2.500) 1078 p1_w280_l160_m1
+         G (0.580, -2.500) 1078 p1_w280_l160_m1
+         D (-0.420, -2.500) 1078 p1_w280_l160_m1
+         B (-1.225, -2.500) 1078 p1_w280_l160_m1
+         B_tapLeft (-0.033, 0.140) 10765 pmos1v_CDNS_796699341745
+         S_source_0 (-0.080, 0.370) 1064 pmos1v_CDNS_796699341745
+         S_source_0 (-0.080, 0.310) 1064 pmos1v_CDNS_796699341745
+         S_source_0 (-0.080, 0.140) 1064 pmos1v_CDNS_796699341745
+         G (0.080, 0.490) 1064 pmos1v_CDNS_796699341745
+         D_drain_0 (0.240, 0.140) 1064 pmos1v_CDNS_796699341745
+         D_drain_0 (0.240, -0.030) 1064 pmos1v_CDNS_796699341745
+         D_drain_0 (0.240, -0.090) 1064 pmos1v_CDNS_796699341745
+         B_tapLeft (-0.302, 0.140) 1064 pmos1v_CDNS_796699341745
+         B_tapLeft (-0.033, 0.140) 10875 pmos1v_CDNS_796699341745
+         B_tapLeft (-0.033, 0.140) 10645 pmos1v_CDNS_796699341745
+         PLUS (0.100, -3.000) 1066 rpoly_1008k
+         MINUS (32.370, -3.000) 1066 rpoly_1008k
+         B (-2.000, -3.000) 1066 rpoly_1008k
+         PLUS (0.100, -3.000) 1078 rpoly_1008k
+         MINUS (32.370, -3.000) 1078 rpoly_1008k
+         B (-2.000, -3.000) 1078 rpoly_1008k
+         PLUS (0.100, -0.150) 1064 resnsnpoly_CDNS_796699341744
+         MINUS (31.100, 16.150) 1064 resnsnpoly_CDNS_796699341744
+         PLUS (0.100, -0.150) 1098 resnsnpoly_CDNS_796699341744
+         MINUS (31.100, 16.150) 1098 resnsnpoly_CDNS_796699341744
+         PLUS (0.100, -3.000) 1066 rpoly_50k
+         MINUS (5.870, -3.000) 1066 rpoly_50k
+         B (-2.000, -3.000) 1066 rpoly_50k
+         PLUS (0.100, -3.000) 1078 rpoly_50k
+         MINUS (5.870, -3.000) 1078 rpoly_50k
+         B (-2.000, -3.000) 1078 rpoly_50k
+         PLUS (0.100, -0.150) 1064 resnsnpoly_CDNS_796699341743
+         MINUS (4.600, -0.150) 1064 resnsnpoly_CDNS_796699341743
+         PLUS (0.100, -0.150) 1098 resnsnpoly_CDNS_796699341743
+         MINUS (4.600, -0.150) 1098 resnsnpoly_CDNS_796699341743
+         PLUS (0.100, -3.000) 1066 rpoly_100k
+         MINUS (10.870, -3.000) 1066 rpoly_100k
+         B (-2.000, -3.000) 1066 rpoly_100k
+         PLUS (0.100, -3.000) 1078 rpoly_100k
+         MINUS (10.870, -3.000) 1078 rpoly_100k
+         B (-2.000, -3.000) 1078 rpoly_100k
+         PLUS (0.100, -0.150) 1064 resnsnpoly_CDNS_796699341742
+         MINUS (9.600, -0.150) 1064 resnsnpoly_CDNS_796699341742
+         PLUS (0.100, -0.150) 1098 resnsnpoly_CDNS_796699341742
+         MINUS (9.600, -0.150) 1098 resnsnpoly_CDNS_796699341742
+         PLUS (0.100, -3.000) 1066 rpoly_5k
+         MINUS (1.370, -3.000) 1066 rpoly_5k
+         B (-2.000, -3.000) 1066 rpoly_5k
+         PLUS (0.100, -3.000) 1078 rpoly_5k
+         MINUS (1.370, -3.000) 1078 rpoly_5k
+         B (-2.000, -3.000) 1078 rpoly_5k
+         PLUS (0.100, -0.150) 1064 resnsnpoly_CDNS_796699341741
+         MINUS (0.100, 5.150) 1064 resnsnpoly_CDNS_796699341741
+         PLUS (0.100, -0.150) 1098 resnsnpoly_CDNS_796699341741
+         MINUS (0.100, 5.150) 1098 resnsnpoly_CDNS_796699341741
+         PLUS (-2.000, -2.000) 1067 mim_6p
+         MINUS (-2.000, -3.000) 1067 mim_6p
+         B (-2.000, -4.000) 1067 mim_6p
+         PLUS (-2.000, -2.000) 1079 mim_6p
+         MINUS (-2.000, -3.000) 1079 mim_6p
+         B (-2.000, -4.000) 1079 mim_6p
+         PLUS (-2.000, -2.000) 1067 mim_20p
+         MINUS (-2.000, -3.000) 1067 mim_20p
+         B (-2.000, -4.000) 1067 mim_20p
+         PLUS (-2.000, -2.000) 1079 mim_20p
+         MINUS (-2.000, -3.000) 1079 mim_20p
+         B (-2.000, -4.000) 1079 mim_20p
+         PLUS (0.000, 4.500) 1066 mim_unit_31f25
+         MINUS (9.000, 4.500) 1066 mim_unit_31f25
+         B (4.500, 0.000) 1066 mim_unit_31f25
+         PLUS (0.000, 4.500) 1078 mim_unit_31f25
+         MINUS (9.000, 4.500) 1078 mim_unit_31f25
+         B (4.500, 0.000) 1078 mim_unit_31f25
+         MINUS (2.535, 2.535) 1062 mimcap_CDNS_796699341740
+         PLUS (2.535, 2.535) 1063 mimcap_CDNS_796699341740
+         MINUS (2.535, 2.535) 1073 mimcap_CDNS_796699341740
+         PLUS (2.535, 2.535) 1074 mimcap_CDNS_796699341740
+
+INFO:    Texts For SELECT -LABEL ...
+         ========================================================================
+
+INFO:    Texts For EXPAND_TEXT_ORIGIN ...
+         ========================================================================
+
+INFO:    Texts For DFM_TEXT ...
+         ========================================================================
+
+INFO:    Texts For Device Text Model Layer ...
+         ========================================================================
+
+INFO:    Texts For Device Text Property Layer ...
+         ========================================================================
+
+INFO:    Layer Summary(Texts For Connectivity):
+         ----------------------------------------------------------------------------
+             LAYER                       ID       TEXTS
+         ----------------------------------------------------------------------------
+         ind10_text                    1062         1
+         ind11_text                    1063         1
+         metal1_conn_text              1064       138
+         metal3_conn_text              1066        43
+         metal4_conn_text              1067        12
+         metal5_conn_text              1068         8
+         metal7_conn_text              1070        13
+         metal10_conn_text             1073         1
+         metal11_conn_text             1074         1
+         m3_label                      1078        43
+         m4_label                      1079        12
+         m5_label                      1080         8
+         m7_label                      1082        13
+         text                          1098         8
+         nwell_conn_text              10645         3
+         nwell_label                  10765         3
+         nwell_pin                    10875         3
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For SELECT -LABEL):
+         ----------------------------------------------------------------------------
+             LAYER                       ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For EXPAND_TEXT_ORIGIN):
+         ----------------------------------------------------------------------------
+             LAYER                       ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For DFM_TEXT):
+         ----------------------------------------------------------------------------
+             LAYER                       ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Expanded Cell Summary
+         M11_M10_CDNS_796699341748 is expanded.
+         resnsnpoly_CDNS_796699341744 is expanded.
+         opamp_v2_physical is expanded.
+         nmos1v_CDNS_796699341748 is expanded.
+WARNING: Unattached port label:
+         Label "MINUS" on layer 1062(ind10_text) at (2.535, 2.535)
+
+WARNING: Unattached port label:
+         Label "PLUS" on layer 1063(ind11_text) at (2.535, 2.535)
+
+INFO:    Status: Runset 100% complete as of 2026-12-07 22:09:09   Elapsed: 00:00:01
+         Worker: Active CPUs  Total Mem(MB)  Active Mem(MB)  CPU time(s)
+              0:    1 /   1             31              18            1
+INFO:	 Status: Finishing as of 2026-12-07 22:09:09   Elapsed: 00:00:01   CPU time[s]: 1
+INFO:    Resource usage by worker at exit:
+                  CPU      Elapsed  CPUs       CPU       Peak        Peak engine
+         Worker:  time[s]  time[s]  Allocated  usage[%]  Memory[MB]  Memory[MB]
+              0:        1        1          1     87.63          31           18
+         Worker resource usage  summary: Total CPU[s]: 1  Run duration[s]: 1  Max peak memory[MB]: 31
+         Worker CPU utilization summary: 1 of 1 available CPU seconds (100.00%) with 1 average available CPU(s)
+INFO:    Extraction result: WARNINGS (Reporter)
+INFO:    Generating summary in /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/integrator2_physical.erc.sum
+INFO:    All selected rules completed
+         Total CPU Time                    : 1(s)
+         Total Real Time                   : 1(s)
+         Total Original Geometry           : 3514(297833)
+         Total ERC RuleChecks              : 0
+         Total ERC Results                 : 0 (0)
+
+
+INFO:    Comparing netlists ...
+INFO:    Setup VLDB (0s)
+INFO:    Init sch rules (0s)
+INFO:    Init lay rules (0s)
+INFO:    Init structures (0s)
+INFO:    Set cells to delete (0s)
+INFO:    Check expand on pin error (0s)
+INFO:    Reading schematic network
+INFO:     inputting cdl netlist /home/xl2345/ece4530/delta-sigma-adc/layout_work/reference.cdl...
+WARNING (NVN-13003): "*.SCALE" is not supported. Use ".OPTION SCALE" instead or specify  'lvs_cdn_flow_options -cdl_use_scale' in the rule file.
+WARNING (NVN-13002): *.RESI is not supported.
+WARNING (NVN-13002): *.RESVAL is not supported.
+WARNING (NVN-13002): *.CAPVAL is not supported.
+INFO:     finished loading cdl netlist /home/xl2345/ece4530/delta-sigma-adc/layout_work/reference.cdl (0s)
+INFO:     commit cdl netlist(s)...
+INFO:     finished committing cdl netlists (0s)
+INFO:    Post sch netlist rule processing (0s)
+INFO:    Reading layout network
+INFO:     inputting (fast parser) cdl netlist  /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/extracted.spi...
+INFO:     finished loading cdl netlist /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/lvs/extracted.spi (0s)
+INFO:     commit cdl netlist(s)...
+INFO:     finished committing cdl netlists (0s)
+INFO:    Post lay netlist rule processing (0s)
+INFO:    Processing blackBox rules (0s)
+INFO:    Processing bindings (0s)
+INFO:    Commit sch verilog netlist (0s)
+INFO:    Commit lay verilog netlist (0s)
+INFO:    Erase netlist data (0s)
+INFO:    Set blackbox cells (0s)
+INFO:    Sch put cells in memory (0s)
+INFO:    Sch update netlist rules (0s)
+INFO:    Sch set devices to delete (0s)
+INFO:    Sch adjust device pins (0s)
+INFO:    Sch calc hier order (0s)
+INFO:    Sch process inherited connections (0s)
+INFO:    Sch generate qrc files (0s)
+INFO:    Sch handle global pins (0s)
+INFO:    Sch apply rule actions with processed netlist (0s)
+INFO:    Sch process cell supply (0s)
+INFO:    Lay put cells in memory (0s)
+INFO:    Lay update netlist rules (0s)
+INFO:    Lay set devices to delete (0s)
+INFO:    Lay calc hier order (0s)
+INFO:    Lay process inherited connections (0s)
+INFO:    Lay generate qrc files (0s)
+INFO:    Lay handle global pins (0s)
+INFO:    Lay apply rule actions with processed netlist (0s)
+INFO:    Lay process cell supply (0s)
+INFO:    Check if interposer flow (0s)
+INFO:    Check binding file (0s)
+INFO:    Set topcell global pin indicator (0s)
+INFO:    Calculate preserve parameterized cells (0s)
+INFO:    Check generic device bindings (0s)
+INFO:    Calculate primitive device bindings (0s)
+INFO:    Remove unused device parameters (0s)
+INFO:    Set instances to flatten inside cells (0s)
+INFO:    Calculate parameters (0s)
+INFO:    Start sch normalization (0s)
+INFO:    Start lay normalization (0s)
+INFO:    Calculate primitive device bindings (2nd time) (0s)
+INFO:    Finalize binding (0s)
+INFO:    Sch join nets (0s)
+INFO:    Sch setup hier normalization (0s)
+INFO:    Sch remove feedthroughs and black box cell instances (0s)
+INFO:    Sch remove identical pins (0s)
+INFO:    Sch calc connection counts (0s)
+INFO:    Run genHierCells (0s)
+INFO:    Reset normalization flags (0s)
+INFO:    Lay join nets (0s)
+INFO:    Lay setup hier normalization (0s)
+INFO:    Lay remove feedthroughs and black box cell instances (0s)
+INFO:    Lay remove identical pins (0s)
+INFO:    Lay calc connection counts (0s)
+INFO:    Normalize sch (0s)
+INFO:    Read in color file (0s)
+INFO:    Set scale factor per cell (0s)
+INFO:    Setup property init rules (0s)
+INFO:    Write sch vldb file (0s)
+INFO:    Write lay vldb file (0s)
+INFO:    Apply preserve parameterized cells (0s)
+INFO:    Cleanup after VLDB processing (0s)
+WARNING (NVN-15002): Rule 'lvs_recognize_gates -all' was set, but either
+           the power net or the ground net (or both) was missing as follows.
+               schematic power
+               schematic ground
+               layout power
+               layout ground
+           Rule 'lvs_recognize_gates -all' requires both power and ground nets to operate.
+           These can be identified using rules 'lvs_power_name' and 'lvs_ground_name'.
+           Resetting rule to 'lvs_recognize_gates -simple'
+WARNING (NVN-10006): No ecdb file available.
+
+INFO:    Cell comparison output format:
+            <Comparing|Top Cell> <Layout Cell> vs <Schematic Cell>
+               <Layout instances> insts vs <Schematic instances> insts  (<Time>)-<Status>
+
+         Top Cell  integrator2_physical vs integrator2_physical
+            36 insts vs 36 insts . . . . . . . . . . . . . . . . . . . . . . . (0s)-match
+
+INFO:    Generating the LVS report...
+           Report Init (0s)
+           Load common queries (0s)
+           Create report (0s)
+           Cleanup (0s)
+INFO:    Report finished
+
+INFO:    Extraction Run Summary
+         Total CPU Time        : 1(s)
+         Total Real Time       : 1(s)
+         Peak Memory Used      : 31.00(M)
+
+
+INFO:    NVN Run Summary
+         Total CPU Time        : 0(s)
+         Total Real Time       : 0(s)
+         Peak Memory Used      : 294.37(M)
+
+
+INFO:    LVS Summary
+         Total CPU Time        : 1(s)
+         Total Real Time       : 1(s)
+         Peak Memory Used      : 294.37(M)
+
+    ###########################################################################################
+    #                                                                                         #
+    # Run Result             : MATCH                                                          #
+    #                                                                                         #
+    # Run Summary            : [WARN]  Extraction Warnings (refer to Extraction Report File)  #
+    #                        : [INFO]  ERC Results: Empty                                     #
+    #                                                                                         #
+    # ERC Summary File       : integrator2_physical.erc.sum                                   #
+    # Extraction Report File : integrator2_physical.rep                                       #
+    # Comparison Report File : integrator2_physical.rep.cls                                   #
+    #                                                                                         #
+    ###########################################################################################
+
+INFO:    Checking in all SoftShare licenses.
+
+Pegasus finished normally. 2026-12-07 22:09:09

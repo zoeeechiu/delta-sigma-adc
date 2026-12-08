@@ -1,0 +1,38 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : integrator1_physical.rep
+ERC Summary File         : /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator1_physical/lvs/integrator1_physical.erc.sum
+LVS Comparison Report    : integrator1_physical.rep.cls
+LVS Softchk Report       : integrator1_physical.softchk
+Layout Name              : /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator1_physical/integrator1_physical.gds ("integrator1_physical")
+User Name                : xl2345
+Creation Time            : Mon Dec  7 22:08:59 2026
+Current directory        : /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator1_physical/lvs
+Pegasus Version          : 23.23-s012 Wed May 29 16:54:16 PDT 2024
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)
+
+Warnings and errors of connectivity for cell "mimcap_CDNS_796699333540"
+-----------------------------------------------------------------------
+
+[WARN] Unattached port label:
+    Label "MINUS" on layer 1062(ind10_text) at (2.535, 2.535)
+
+[WARN] Unattached port label:
+    Label "PLUS" on layer 1063(ind11_text) at (2.535, 2.535)
+

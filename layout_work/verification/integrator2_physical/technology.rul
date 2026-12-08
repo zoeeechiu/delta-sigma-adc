@@ -1,0 +1,1 @@
+technology "gpdk045_pvs" -ruleSet "default" -techLib "/opt/cadence-designkits/gpdk045_v_6_0/pvtech.lib";

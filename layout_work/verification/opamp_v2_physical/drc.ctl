@@ -1,0 +1,12 @@
+text_depth -primary;
+virtual_connect -colon no;
+virtual_connect -semicolon_as_colon yes;
+virtual_connect -noname;
+virtual_connect -report no;
+virtual_connect -depth -primary;
+report_summary -drc "opamp_v2_physical.sum" -replace;
+max_results -drc 1000;
+results_db -drc "opamp_v2_physical.drc_errors.ascii" -ascii;
+abort_on_layout_error yes;
+layout_format gdsii;
+layout_path "/home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/opamp_v2_physical/opamp_v2_physical.gds";

@@ -1,0 +1,127 @@
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.03s.
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version IC23.1-64b 05/22/2024 07:39 (cpgbld16) $
+          : sub-version  IC23.1-64b.ISR7.27 
+Started at: 07-Dec-2026  22:08:53
+User Name : xl2345
+Host Name : ecelinux-18.ece.cornell.edu
+Directory : /home/xl2345/ece4530
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+Loading gpdk045/libInit.il ...
+	Loading gpdk045/loadCxt.ile ... done!
+	Loading context 'gpdk045' from library 'gpdk045' ... done!
+	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+	Loading gpdk045/gpdk045_customFilter.il ... done!
+	Loading gpdk045/libInitCustomExit.il ... 
+	Loading Environment Settings ...
+	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+
+  *************************************************************           
+  *              Cadence Design Systems, Inc.                 *           
+  *                                                           *           
+  *                    Generic 45nm PDK                       *           
+  *                        (gpdk045)                          *           
+  *                                                           *           
+  *************************************************************           
+	
+
+	VERSION: 6.0 (09-September-2019)
+
+done!
+Loaded gpdk045/libInit.il successfully!
+WARNING (XSTRM-20): Output Stream file '/home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator1_physical/integrator1_physical.gds' already exists. It will be overwritten.
+INFO (XSTRM-217): Reading the layer map file, /opt/cadence-designkits/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+INFO (XSTRM-427): Based on current hardware configuration, running XStream Out translation in multi-threaded mode with 4 threads.
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 adc
+strmFile                                /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator1_physical/integrator1_physical.gds
+topCell                                 integrator1_physical
+view                                    layout
+logFile                                 /home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator1_physical/stream.log
+layerMap                                /opt/cadence-designkits/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+case                                    Preserve
+convertDot                              node
+convertPin                              geometryAndText
+
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'instance:drawing' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+INFO (XSTRM-223): 1. Translating stdVia gpdk045/M8_M7/layout as STRUCTURE M8_M7_CDNS_796699333540.
+INFO (XSTRM-223): 2. Translating stdVia gpdk045/M4_M3/layout as STRUCTURE M4_M3_CDNS_796699333541.
+INFO (XSTRM-223): 3. Translating stdVia gpdk045/M7_M6/layout as STRUCTURE M7_M6_CDNS_796699333542.
+INFO (XSTRM-223): 4. Translating stdVia gpdk045/M6_M5/layout as STRUCTURE M6_M5_CDNS_796699333543.
+INFO (XSTRM-223): 5. Translating stdVia gpdk045/M5_M4/layout as STRUCTURE M5_M4_CDNS_796699333544.
+INFO (XSTRM-223): 6. Translating stdVia gpdk045/M3_M2/layout as STRUCTURE M3_M2_CDNS_796699333545.
+INFO (XSTRM-223): 7. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_796699333546.
+INFO (XSTRM-223): 8. Translating stdVia gpdk045/M1_PSUB/layout as STRUCTURE M1_PSUB_CDNS_796699333547.
+INFO (XSTRM-223): 9. Translating stdVia gpdk045/M11_M10/layout as STRUCTURE M11_M10_CDNS_796699333548.
+INFO (XSTRM-223): 10. Translating stdVia gpdk045/M10_M9/layout as STRUCTURE M10_M9_CDNS_796699333549.
+INFO (XSTRM-223): 11. Translating stdVia gpdk045/M9_M8/layout as STRUCTURE M9_M8_CDNS_7966993335410.
+INFO (XSTRM-223): 12. Translating stdVia gpdk045/M8_M7/layout as STRUCTURE M8_M7_CDNS_7966993335411.
+INFO (XSTRM-223): 13. Translating stdVia gpdk045/M7_M6/layout as STRUCTURE M7_M6_CDNS_7966993335412.
+INFO (XSTRM-223): 14. Translating stdVia gpdk045/M6_M5/layout as STRUCTURE M6_M5_CDNS_7966993335413.
+INFO (XSTRM-223): 15. Translating stdVia gpdk045/M5_M4/layout as STRUCTURE M5_M4_CDNS_7966993335414.
+INFO (XSTRM-223): 16. Translating stdVia gpdk045/M4_M3/layout as STRUCTURE M4_M3_CDNS_7966993335415.
+INFO (XSTRM-223): 17. Translating cellview gpdk045/mimcap/layout as STRUCTURE mimcap_CDNS_796699333540.
+INFO (XSTRM-223): 18. Translating cellview adc/mim_unit_31f25/layout as STRUCTURE mim_unit_31f25.
+INFO (XSTRM-223): 19. Translating cellview adc/mim_20p/layout as STRUCTURE mim_20p.
+INFO (XSTRM-223): 20. Translating cellview adc/mim_6p/layout as STRUCTURE mim_6p.
+INFO (XSTRM-223): 21. Translating cellview gpdk045/resnsnpoly/layout as STRUCTURE resnsnpoly_CDNS_796699333541.
+INFO (XSTRM-223): 22. Translating cellview adc/rpoly_5k/layout as STRUCTURE rpoly_5k.
+INFO (XSTRM-223): 23. Translating cellview gpdk045/resnsnpoly/layout as STRUCTURE resnsnpoly_CDNS_796699333542.
+INFO (XSTRM-223): 24. Translating cellview adc/rpoly_100k/layout as STRUCTURE rpoly_100k.
+INFO (XSTRM-223): 25. Translating cellview gpdk045/resnsnpoly/layout as STRUCTURE resnsnpoly_CDNS_796699333543.
+INFO (XSTRM-223): 26. Translating cellview adc/rpoly_50k/layout as STRUCTURE rpoly_50k.
+INFO (XSTRM-223): 27. Translating cellview gpdk045/resnsnpoly/layout as STRUCTURE resnsnpoly_CDNS_796699333544.
+INFO (XSTRM-223): 28. Translating cellview adc/rpoly_1008k/layout as STRUCTURE rpoly_1008k.
+INFO (XSTRM-223): 29. Translating cellview gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_796699333545.
+INFO (XSTRM-223): 30. Translating cellview adc/p1_w280_l160_m1/layout as STRUCTURE p1_w280_l160_m1.
+INFO (XSTRM-223): 31. Translating cellview gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_796699333546.
+INFO (XSTRM-223): 32. Translating cellview adc/p1_w280_l160_m10/layout as STRUCTURE p1_w280_l160_m10.
+INFO (XSTRM-223): 33. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_796699333547.
+INFO (XSTRM-223): 34. Translating cellview adc/n1_w240_l160_m1/layout as STRUCTURE n1_w240_l160_m1.
+INFO (XSTRM-223): 35. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_796699333548.
+INFO (XSTRM-223): 36. Translating cellview adc/n1_w240_l160_m20/layout as STRUCTURE n1_w240_l160_m20.
+INFO (XSTRM-223): 37. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_796699333549.
+INFO (XSTRM-223): 38. Translating cellview adc/n1_w240_l160_m10/layout as STRUCTURE n1_w240_l160_m10.
+INFO (XSTRM-223): 39. Translating cellview adc/opamp_v2_physical/layout as STRUCTURE opamp_v2_physical.
+INFO (XSTRM-223): 40. Translating cellview gpdk045/pmos2v/layout as STRUCTURE pmos2v_CDNS_7966993335410.
+INFO (XSTRM-223): 41. Translating cellview adc/p2_w640_l150_m1/layout as STRUCTURE p2_w640_l150_m1.
+INFO (XSTRM-223): 42. Translating cellview gpdk045/nmos2v/layout as STRUCTURE nmos2v_CDNS_7966993335411.
+INFO (XSTRM-223): 43. Translating cellview adc/n2_w640_l150_m1/layout as STRUCTURE n2_w640_l150_m1.
+INFO (XSTRM-223): 44. Translating cellview adc/mim_500f/layout as STRUCTURE mim_500f.
+INFO (XSTRM-223): 45. Translating cellview adc/mim_250f/layout as STRUCTURE mim_250f.
+INFO (XSTRM-223): 46. Translating cellview adc/integrator1_physical/layout as STRUCTURE integrator1_physical.
+
+Summary of Objects Translated:
+	Scalar Instances:                       909
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  466
+	Rectangles:                             3071
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Stitch:                                 0
+	Standard Vias                           791
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               0
+	Text:                                   76
+	TextDisplay:                            8
+	Cells:                                  46
+
+Elapsed Time: 0.3s   User Time: 0.1s   CPU Time: 0.0s   Peak VM: 39384KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '2' warning(s) found.

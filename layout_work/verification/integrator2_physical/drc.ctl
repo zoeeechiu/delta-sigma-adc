@@ -1,0 +1,12 @@
+text_depth -primary;
+virtual_connect -colon no;
+virtual_connect -semicolon_as_colon yes;
+virtual_connect -noname;
+virtual_connect -report no;
+virtual_connect -depth -primary;
+report_summary -drc "integrator2_physical.sum" -replace;
+max_results -drc 1000;
+results_db -drc "integrator2_physical.drc_errors.ascii" -ascii;
+abort_on_layout_error yes;
+layout_format gdsii;
+layout_path "/home/xl2345/ece4530/delta-sigma-adc/layout_work/verification/integrator2_physical/integrator2_physical.gds";
