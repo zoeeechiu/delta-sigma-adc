@@ -64,8 +64,8 @@ def sample_bits(t, v, fs, vdd, t0, skip, n, frac):
 
 def sndr_fft(y, fs, fb, fin=None):
     n = len(y)
-    w = np.hanning(n)
-    P = np.abs(np.fft.rfft((y - y.mean()) * w)) ** 2
+    w = np.hanning(n + 1)[:-1]
+    P = np.abs(np.fft.rfft((y - np.sum(w * y) / np.sum(w)) * w)) ** 2
     df = fs / n
     band = int(fb / df)
     kin = int(round(fin / df)) if fin else 1 + int(np.argmax(P[1:band + 1]))
